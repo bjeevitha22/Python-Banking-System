@@ -1,0 +1,8 @@
+{
+    "12345": {
+        "name": "pnb",
+        "account_type": "savings",
+        "balance": 0,
+        "transactions": []
+    }
+}
