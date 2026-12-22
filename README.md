@@ -1,10 +1,9 @@
 
-# Banking Management System
+# Python Banking Management System
 
 ## Project Description
 
-A Python-based Banking Management System
-developed using Object-Oriented Programming.
+A Python-based Banking Management System developed using Object-Oriented Programming (OOP).
 
 ## Features
 
@@ -14,9 +13,9 @@ developed using Object-Oriented Programming.
 - Withdraw money
 - Check account balance
 - View transaction history
-- Save account details using JSON
+- Store account details using JSON
 
-## OOP Concepts
+## OOP Concepts Used
 
 1. Classes and Objects
 2. Constructors
@@ -30,16 +29,16 @@ developed using Object-Oriented Programming.
 
 - Python
 - JSON
-- VS Code
+- Visual Studio Code
 
 ## Project Files
 
 - main.py
 - account.py
+- bank.py
 - savings_account.py
 - current_account.py
 - transaction.py
-- bank.py
 - bank_data.json
 - class_diagram.md
 
@@ -48,9 +47,11 @@ developed using Object-Oriented Programming.
 1. Install Python.
 2. Open the project in VS Code.
 3. Open the terminal.
-4. Run:
+4. Run the following command:
 
+```bash
 python main.py
+```
 
 ## Author
 
